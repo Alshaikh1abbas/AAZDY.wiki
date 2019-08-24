@@ -17,10 +17,10 @@ Approaches/ Methods:
 Workflow:
 We got the cables connection wrong. After we checked with code to troubleshoot the connection, we found out that the connection wasn’t connected in the correct way. Next, we changed the connection and adjusted the code to work as traffic light.
 Circuit Diagram:
-https://github.com/Alshaikh1abbas/AAZDY/blob/master/screenshot_1.png
+![Photo](https://github.com/Alshaikh1abbas/AAZDY/blob/master/screenshot_1.png)
 
 For video check this link below : 
-https://github.com/Alshaikh1abbas/AAZDY/blob/master/1st%20class%20video.MOV
+[Video Link](https://github.com/Alshaikh1abbas/AAZDY/blob/master/1st%20class%20video.MOV)
 
 Parameters:
 We changed the code and added light order and increasing the delay time.
