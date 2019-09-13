@@ -20,6 +20,8 @@ The goal of ICP4 was to design android application to control led light on and o
 First we connected both the LED LIGHT and Bluetooth device to the circuit. Also, started to build our app using MIT website then we download it to one of our smartphones. We had some difficulty identify our Bluetooth to work and controlling led light, we had to disconnect the pin0 and reconnected again to make it work, but we were missing library code also to make sure that we can run the app. Eventually we were able to complete the task.
 
 **Circuit Diagram:**
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%204/DIGRAM.HEIC)
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%204/ScreenShot.png)
 
 **Parameters: **
 •First, build phone app using MIT website
