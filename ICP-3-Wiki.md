@@ -21,7 +21,7 @@ https://m.youtube.com/watch?v=_xlOQh04ntg
 https://m.youtube.com/watch?v=hvivq4QZbSg
 
 **ICP3 Full video linke:**
-[Link](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%203/full%20video%20ICP3.mp4)
+[Full Video](https://youtu.be/op5pRJYKEcg)
 
 **Introduction:**
 The goal of ICP3 was to read weather humidity sensor, barometer sensor, UV sensor, dust sensor, and light sensor and transmit all readings to LCD and then through Wi-fi to thingspeak using the API writing key, to analyze given data into graphical information.
