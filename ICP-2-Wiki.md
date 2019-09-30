@@ -34,5 +34,6 @@ First we connected both the lcd and heartbeat monitor through trial and error. A
 There were some confusions on how the lcd was supposed to be wired, and there were major difficulties in both wiring and connecting to the esp Wi-Fi module. After some assistance with the wiring we spent a considerable amount of time troubleshooting the connection error, only to learn that it were three lines of code missing. The applicable uses we saw were transmitting a patients bpm for observation, to see if its stable and erratic. 
 
 **Conclusion:**
+
 Most of our difficulties and time wasted came from troubleshooting the esp Wi-fi model. We were however able to successful see how data can be transmit to a third party through an internet connection and API usage.  Applicable uses a of this can be seen in health, sport, etc.
 
