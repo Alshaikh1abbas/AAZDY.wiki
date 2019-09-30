@@ -1,8 +1,8 @@
-# Github:
-Github.com/AnthonyYos/IoT
-github.com/aaackc
-github.com/s0720bae
-github.com/Alshaikh1abbas
+**Github:**
+* Github.com/AnthonyYos/IoT
+* github.com/aaackc
+* github.com/s0720bae
+* github.com/Alshaikh1abbas
 
 # Video:
 https://www.youtube.com/watch?v=G7MyKo9cvGs&feature=youtu.be
