@@ -20,8 +20,17 @@
 * Installed and added arduino nodes into node red.
 * Created a flow that would repeat every couple a seconds that would light a single led to mimic a traffic light.
 
-**Flow Diagrams:**
+**Diagrams:**
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%207/D1.jpg)
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%207/D2.jpg)
 
+**Node-red Flow Diagrams:**
+1. Lowercase flow
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%207/Lowercase%20flow.png)
+2. Temp conversion flow
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%207/Temp%20conversion%20flow.png)
+3. Traffic light flow
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%207/Traffic%20light%20flow.png)
 
 **Parameters:**
 * Created a flow to lowercase an input.
