@@ -21,7 +21,7 @@ Circuit Diagram:
 ![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%201/D1.png)
 
 For video check this link below : 
-[Video Link](https://github.com/Alshaikh1abbas/AAZDY/blob/master/1st%20class%20video.MOV)
+[ICP 1 Video](https://youtu.be/4bghA6ImdnI)
 
 Parameters:
 We changed the code and added light order and increasing the delay time.
