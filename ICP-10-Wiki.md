@@ -20,15 +20,17 @@ Followed a guide on how to setup a python script that would both interact with t
 * Change script for personal use case
 
 # **Raspberry Diagram:**
-
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%2010/Documentation/Raspberry%20pi.jpg)
 
 # **Parameters:**
 * Added api keys to existing script
 * Added code to use camera
 * Added code to post message and picture to twitter 
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%2010/Documentation/Script.png)
 
 # **Evaluation & Discussion:**
 ICP was very slow to start, as we've been having trouble getting the raspberry pi to work for our group. Afterwards the ICP was rather straightforward after using a guide on how to use the twython to post to twitter, and another guide on how to use the picamera.
 
 # **Conclusion:**
 We were exposed to a use case of how a raspberry pi can be used to interact with twitter. We are able to see how the raspberry pi can be used to for many different purposes when interacting with twitter, without the direct input of the user.
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%2010/Documentation/Twitter%20msg.png)
