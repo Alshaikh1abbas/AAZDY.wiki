@@ -30,13 +30,15 @@ first we had to assemble the robot arm based on this page guide https://www.hack
 5. check the performance 
 
 ## App Diagram:
-Picture of App (Position page)
-Picture of App (Initial page)
-Picture of App (Loop page)
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%206%20%26%207%20Robot%20Arm/screen%20shots/Pic1%20Position%20page.JPG)
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%206%20%26%207%20Robot%20Arm/screen%20shots/P2%20Initial%20page.JPG)
 
 ## Circuit Diagram:
 Clear picture of arm project diagram Circuit
-Picture of Arm 4DoF 
+& Picture of Arm 4DoF.
+
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%206%20%26%207%20Robot%20Arm/screen%20shots/digram.png)
+![](https://github.com/Alshaikh1abbas/AAZDY/blob/master/ICP%206%20%26%207%20Robot%20Arm/screen%20shots/arm.png)
 
 
 ## Parameters:
