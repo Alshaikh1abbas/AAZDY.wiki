@@ -1,4 +1,4 @@
-# ICP 6 Lesson 6 report : Robot Arm
+# ICP Lesson 6 & 7 Report : Robot Arm
 
 ## Github:
 * Github.com/AnthonyYos/IoT
