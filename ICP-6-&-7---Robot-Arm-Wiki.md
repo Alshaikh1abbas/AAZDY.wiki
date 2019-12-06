@@ -7,7 +7,7 @@
 * github.com/Alshaikh1abbas
 
 ## Video: 
-link
+[YouTube Link](https://youtu.be/WAoR9_TLlzg)
 
 ## Introduction:
 The goal of this ICP was to creating and designing a robot arm to pickup items using Arduino, & 4dof arm and Android application to run and control the arm to do basic tasks.
