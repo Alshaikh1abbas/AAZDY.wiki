@@ -54,4 +54,4 @@ Clear picture of arm project diagram Circuit
 We first tried to connect the Arduino through Bluetooth with the mobile web app but it was unable to communicate. The communication between app and  WIZnet failed then we decided to try public networks but still couldn't make it, we got several errors and the connection was not stable. after two weeks of trying we finally give-up we could not successfully establish the communication , but The arm is working fine 
 
 ## Conclusion:
-this IOT arm was challenging in terms of communication between WIZnet  and the arm . many ways to make the connection works but no results. but the arm itself works fine also the app too. We learned to assemble the robot arm and operate it using the code.
+We learned how to control the arm in 2 different ways and do specific task for the robotic arm.. this IOT arm was challenging in terms of communication between WIZnet  and the arm . many ways to make the connection works but no results. but the arm itself works fine also the app too. We learned to assemble the robot arm and operate it using the code.
