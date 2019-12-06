@@ -1,10 +1,10 @@
 # ICP 6 Lesson 6 report
 
 ## Github:
-• Github.com/AnthonyYos/IoT
-• github.com/aaackc
-• github.com/s0720bae
-• github.com/Alshaikh1abbas
+* Github.com/AnthonyYos/IoT
+* github.com/aaackc
+* github.com/s0720bae
+* github.com/Alshaikh1abbas
 
 ## Video: 
 link
@@ -29,13 +29,15 @@ first we had to assemble the robot arm based on this page guide https://www.hack
 4. install application to send/receive commands to the robotic arm. 
 5. check the performance 
 
-## Block Diagram:
-pic1 : 
-pic1 : 
-pic3 : 
+## App Diagram:
+Picture of App (Position page)
+Picture of App (Initial page)
+Picture of App (Loop page)
 
 ## Circuit Diagram:
-pic 
+Clear picture of arm project diagram Circuit
+Picture of Arm 4DoF 
+
 
 ## Parameters:
 **Here is list of Hardware & Software we used:**
